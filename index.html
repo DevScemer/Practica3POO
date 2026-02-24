@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Práctica 3 Zaizar Velasco Mauricio</title>
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!--Contenedor de botones-->
+    <div id="buttons">
+        <button id="btnMenuSum">Calcular sumatoria</button>
+        <button id="btnMenuFact">Calcular factorial</button>
+        <button id="btnMenuSerie">Calcular serie numérica</button>
+    </div>
+
+    <!--Sección de sumatoria-->
+    <div id="sumattion" style="display: none;">
+        <h2>Calcular sumatoria</h2>
+        <label for="nSum">Ingrese el valor N:</label>
+        <input type="number" id="nSum" name="nSum">
+        <button id="btnSumattion">Calcular suma</button>
+        <p id="result"></p>
+    </div>
+
+    <!--Sección factorial-->
+    <div id="factorial" style="display: none;">
+        <h2>Calcular factorial</h2>
+        <label for="nFactorial">Ingrese el valor N:</label>
+        <input type="number" id="nFactorial" name="nFactorial">
+        <button id="btnFactorial">Calcular factorial</button>
+        <p id="resultFactorial"></p>
+    </div>
+
+    <!--Sección de la serie-->
+    <div id="serieNum" style="display: none;">
+        <h2>Calcular serie númerica</h2>
+        <label for="nSerie">Ingrese el valor N:</label>
+        <input type="number" id="nSerie" name="nSerie">
+        <button id="btnSerie">Calcular serie</button>
+        <p id="resultSerie"></p>
+    </div>
+</body>
+</html>
