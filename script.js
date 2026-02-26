@@ -20,7 +20,7 @@ document.getElementById("btnSumattion").addEventListener("click", calculateSum);
 document.getElementById("btnFactorial").addEventListener("click", calculateFactorial);
 document.getElementById("btnSerie").addEventListener("click", calculateSerie);
 
-// Helper simple: devuelve entero positivo o null
+//Valida si es positivo entero
 function getPositiveInt(value){
     const num = Number(value);
     if (!Number.isFinite(num) || !Number.isInteger(num) || num <= 0) return null;
@@ -30,7 +30,8 @@ function getPositiveInt(value){
 //Función para mostrar mensajes de error o éxito
 function showMessage(elementId, msg, type){
     const el = document.getElementById(elementId);
-    el.textContent = msg;
+    //Usar innerHTML para permitir saltos de línea y formato
+    el.innerHTML = String(msg).replace(/\n/g, '<br>');
     el.className = type === 'error' ? 'error' : (type === 'success' ? 'success' : '');
 }
 
